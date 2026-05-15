@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx expo:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(rm -rf \"C:/projects/burbo/node_modules\")",
+      "Bash(rm -f \"C:/projects/burbo/package-lock.json\")",
+      "Bash(node -e \"console.log\\(require\\(''./node_modules/react-native-reanimated/package.json''\\).version\\)\")",
+      "Bash(node -e \"console.log\\(require\\(''./node_modules/nativewind/package.json''\\).version\\)\")",
+      "Bash(node -e \"console.log\\(require\\(''./node_modules/tailwindcss/package.json''\\).version\\)\")"
+    ]
+  }
+}
